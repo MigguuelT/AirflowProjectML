@@ -65,10 +65,10 @@ Este projeto transforma um fluxo analítico manual em um **pipeline orquestrado 
 ```text
 AirflowProjectML/
 ├── dags/
-│   └── [nome_da_sua_dag].py      # Definição da DAG, agendamento e encadeamento das tasks
-├── src/                          # Módulos Python desacoplados (ETL, treino, avaliação)
+│   └── training_dag.py      # Definição da DAG, agendamento e encadeamento das tasks
+├── notebooks/                          # Módulos Python desacoplados (ETL, treino, avaliação)
 ├── data/                         # Dados de entrada, intermediários e predições geradas
-├── models/                       # Artefatos dos modelos treinados
+├── pipeline/                       # Artefatos dos modelos treinados
 ├── requirements.txt              # Dependências do projeto
 └── README.md
 ```
@@ -77,12 +77,11 @@ AirflowProjectML/
 
 ## 5. Métricas e Resultados do Modelo
 
-* **Problema Modelado:** `[Ex: Classificação de churn / Previsão de demanda / Risco de crédito]`
-* **Algoritmo Utilizado:** `[Ex: RandomForestClassifier / GradientBoosting / LogisticRegression]`
+* **Problema Modelado:** `[Classificação de churn]`
+* **Algoritmo Utilizado:** `[RandomForestClassifier / NaiveBayes / LogisticRegression]`
 * **Performance em Validação:**
-  * **Acurácia / ROC-AUC:** `[0.XX]`
-  * **F1-Score:** `[0.XX]`
-  * **Precision / Recall:** `[0.XX / 0.XX]`
+  * **Acurácia / ROC-AUC:** `[0.83 / 0.85]`
+
 
 ---
 
